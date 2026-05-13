@@ -1,6 +1,6 @@
 ﻿namespace ConsoleApp1._3_DomainModel;
 
-public class StudentName
+public record StudentName
 {
     public string Value { get;}
 
